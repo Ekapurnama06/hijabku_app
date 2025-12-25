@@ -1,0 +1,45 @@
+name: hijabku_app
+description: Aplikasi Katalog Hijab Modern dengan Flutter
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+
+  # Network & API
+  http: ^1.1.0
+
+  # Local Storage
+  sqflite: ^2.3.0
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.1
+
+  # UI Enhancement
+  cached_network_image: ^3.3.0
+  intl: ^0.18.1
+
+  # Update: Menggunakan versi ^1.0.7 untuk fitur ganti foto profil
+  image_picker: ^1.0.7
+
+  # Icons
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Uncomment jika punya assets
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/

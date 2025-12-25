@@ -1,0 +1,224 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Hijab Voal Premium Motif Bunga",
+      "category": "Hijab Segi Empat",
+      "material": "Voal Premium",
+      "price": 85000,
+      "description": "Hijab voal premium dengan motif bunga yang elegan. Bahan adem dan nyaman dipakai seharian.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab1.jpg",
+      "colors": ["Dusty Pink", "Mauve", "Cream", "Mocca"],
+      "sizes": ["180x75cm"]
+    },
+    {
+      "id": 2,
+      "name": "Hijab Pashmina Ceruti Polos Elegant",
+      "category": "Hijab Pashmina",
+      "material": "Ceruti Babydoll",
+      "price": 95000,
+      "description": "Pashmina ceruti dengan warna polos yang elegant. Cocok untuk acara formal maupun casual.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab2.jpg",
+      "colors": ["Navy", "Hitam", "Abu-abu", "Putih"],
+      "sizes": ["200x75cm"]
+    },
+    {
+      "id": 3,
+      "name": "Hijab Segi Empat Maxmara Gradasi",
+      "category": "Hijab Segi Empat",
+      "material": "Maxmara Silk",
+      "price": 125000,
+      "description": "Hijab segi empat maxmara dengan gradasi warna yang cantik. Material premium dan mewah.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab3.jpg",
+      "colors": ["Gold", "Silver", "Rose Gold"],
+      "sizes": ["110x110cm"]
+    },
+    {
+      "id": 4,
+      "name": "Hijab Instant Plisket Printed",
+      "category": "Hijab Instant",
+      "material": "Plisket Premium",
+      "price": 75000,
+      "description": "Hijab instant dengan motif printed modern. Praktis dan mudah dipakai.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab4.jpg",
+      "colors": ["Tosca", "Coral", "Lilac"],
+      "sizes": ["One Size"]
+    },
+    {
+      "id": 5,
+      "name": "Hijab Bergo Jersey Doff",
+      "category": "Hijab Bergo",
+      "material": "Jersey Premium",
+      "price": 65000,
+      "description": "Hijab bergo jersey dengan finishing doff. Nyaman untuk aktivitas sehari-hari.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab5.jpg",
+      "colors": ["Hitam", "Navy", "Cokelat"],
+      "sizes": ["All Size"]
+    },
+    {
+      "id": 6,
+      "name": "Hijab Square Wolfis Glossy",
+      "category": "Hijab Segi Empat",
+      "material": "Wolfis Premium",
+      "price": 55000,
+      "description": "Hijab square wolfis dengan permukaan glossy yang mengkilap. Cocok untuk pesta.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab6.jpg",
+      "colors": ["Maroon", "Emerald", "Royal Blue"],
+      "sizes": ["115x115cm"]
+    },
+    {
+      "id": 7,
+      "name": "Hijab Pashmina Diamond Motif",
+      "category": "Hijab Pashmina",
+      "material": "Diamond Italiano",
+      "price": 110000,
+      "description": "Pashmina diamond dengan motif elegan. Material tidak mudah kusut.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab7.jpg",
+      "colors": ["Champagne", "Mocca", "Beige"],
+      "sizes": ["190x70cm"]
+    },
+    {
+      "id": 8,
+      "name": "Hijab Bella Square Two Tone",
+      "category": "Hijab Segi Empat",
+      "material": "Bella Square",
+      "price": 89000,
+      "description": "Hijab bella square dengan kombinasi dua warna. Tampilan lebih fresh dan modern.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab8.jpg",
+      "colors": ["Pink-Grey", "Blue-Cream", "Green-White"],
+      "sizes": ["110x110cm"]
+    },
+    {
+      "id": 9,
+      "name": "Hijab Turkish Shawl Emboss",
+      "category": "Hijab Pashmina",
+      "material": "Turkish Premium",
+      "price": 135000,
+      "description": "Turkish shawl dengan emboss pattern yang mewah. Import quality.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab9.jpg",
+      "colors": ["Burgundy", "Forest Green", "Midnight Blue"],
+      "sizes": ["200x80cm"]
+    },
+    {
+      "id": 10,
+      "name": "Hijab Rawis Premium Stripe",
+      "category": "Hijab Segi Empat",
+      "material": "Rawis Premium",
+      "price": 78000,
+      "description": "Hijab rawis dengan motif stripe minimalis. Cocok untuk gaya kasual.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab10.jpg",
+      "colors": ["Black-White", "Navy-Cream", "Grey-Pink"],
+      "sizes": "120x120cm"]
+    },
+    {
+      "id": 11,
+      "name": "Hijab Instan Arrafi Syar'i",
+      "category": "Hijab Instant",
+      "material": "Arrafi Premium",
+      "price": 95000,
+      "description": "Hijab instan model arrafi yang syar'i dan nyaman. Praktis untuk daily use.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab11.jpg",
+      "colors": ["Hitam", "Navy", "Abu Tua"],
+      "sizes": ["All Size"]
+    },
+    {
+      "id": 12,
+      "name": "Hijab Khimar Syar'i Polos",
+      "category": "Hijab Khimar",
+      "material": "Ceruti Premium",
+      "price": 145000,
+      "description": "Khimar syar'i dengan bahan ceruti yang jatuh. Menutup dada dengan sempurna.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab12.jpg",
+      "colors": ["Hitam", "Navy", "Olive", "Mocca"],
+      "sizes": ["80cm", "90cm", "100cm"]
+    },
+    {
+      "id": 13,
+      "name": "Hijab Sport Active Polyester",
+      "category": "Hijab Sport",
+      "material": "Polyester Premium",
+      "price": 68000,
+      "description": "Hijab sport dengan bahan quick dry. Cocok untuk olahraga dan aktivitas outdoor.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab13.jpg",
+      "colors": ["Black", "Navy", "Grey", "Red"],
+      "sizes": ["One Size"]
+    },
+    {
+      "id": 14,
+      "name": "Hijab Segiempat Jumbo Katun",
+      "category": "Hijab Segi Empat",
+      "material": "Katun Paris",
+      "price": 72000,
+      "description": "Hijab segiempat jumbo berbahan katun yang adem. Ukuran ekstra besar.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab14.jpg",
+      "colors": ["Cream", "Mocca", "Olive", "Terracotta"],
+      "sizes": ["130x130cm"]
+    },
+    {
+      "id": 15,
+      "name": "Hijab Pashmina Sabyan Bubble",
+      "category": "Hijab Pashmina",
+      "material": "Bubble Pop",
+      "price": 82000,
+      "description": "Pashmina sabyan dengan tekstur bubble pop yang unik. Tidak mudah melorot.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab15.jpg",
+      "colors": ["Dusty", "Mauve", "Lilac", "Mint"],
+      "sizes": ["180x70cm"]
+    },
+    {
+      "id": 16,
+      "name": "Hijab Daily Casual Viscose",
+      "category": "Hijab Segi Empat",
+      "material": "Viscose Premium",
+      "price": 58000,
+      "description": "Hijab daily dengan bahan viscose yang ringan. Perfect untuk daily wear.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab16.jpg",
+      "colors": ["Basic Colors"],
+      "sizes": ["110x110cm"]
+    },
+    {
+      "id": 17,
+      "name": "Hijab Formal Elegant Satin",
+      "category": "Hijab Segi Empat",
+      "material": "Satin Silk",
+      "price": 115000,
+      "description": "Hijab formal berbahan satin silk. Cocok untuk acara resmi dan pesta.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab17.jpg",
+      "colors": ["Wine", "Emerald", "Sapphire"],
+      "sizes": ["115x115cm"]
+    },
+    {
+      "id": 18,
+      "name": "Hijab Motif Floral Paradise",
+      "category": "Hijab Segi Empat",
+      "material": "Voal Premium",
+      "price": 88000,
+      "description": "Hijab dengan motif floral paradise yang cantik. Warna cerah dan ceria.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab18.jpg",
+      "colors": ["Floral Mix"],
+      "sizes": ["115x115cm"]
+    },
+    {
+      "id": 19,
+      "name": "Hijab Polkadot Classic Retro",
+      "category": "Hijab Segi Empat",
+      "material": "Voal Premium",
+      "price": 79000,
+      "description": "Hijab dengan motif polkadot classic yang timeless. Retro style yang kembali trend.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab19.jpg",
+      "colors": ["Black Dot", "Navy Dot", "Brown Dot"],
+      "sizes": ["110x110cm"]
+    },
+    {
+      "id": 20,
+      "name": "Hijab Abstract Art Modern",
+      "category": "Hijab Segi Empat",
+      "material": "Maxmara Silk",
+      "price": 128000,
+      "description": "Hijab dengan motif abstract art yang modern dan artistic. Statement piece.",
+      "image": "https://raw.githubusercontent.com/YOUR_USERNAME/hijab-images/main/hijab20.jpg",
+      "colors": ["Art Mix"],
+      "sizes": ["115x115cm"]
+    }
+  ]
+}
